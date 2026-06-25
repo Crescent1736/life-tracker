@@ -124,7 +124,7 @@ export function useTasks() {
   )
 
   const reorderInZone = useCallback(
-    (zone: TaskZone, orderedIds: string[]) => {
+    (_zone: TaskZone, orderedIds: string[]) => {
       const updated = tasks.map((t) => {
         const idx = orderedIds.indexOf(t.id)
         if (idx === -1) return t
